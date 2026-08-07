@@ -1,0 +1,31 @@
+name: Product change
+description: Define a reviewable website outcome before implementation.
+title: "[Product] "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Outcome
+      description: What should be better for the user or operator?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Product and brand context
+      description: Link the relevant Out At OS sources or decision record.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      placeholder: "- [ ] Observable result"
+    validations:
+      required: true
+  - type: textarea
+    id: risks
+    attributes:
+      label: Privacy, accessibility, and deployment considerations
+
