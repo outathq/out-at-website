@@ -11,122 +11,187 @@
   <script src="../assets/join-form.js" defer></script>
 </head>
 <body class="mvp-page">
-  <header class="mvp-header">
-    <a class="mvp-wordmark" href="/poppet/">
-      <span>OUT AT</span>
-      <span class="gradient-line"></span>
-    </a>
-    <nav class="mvp-nav" aria-label="Primary navigation">
-      <a href="/poppet/#coming">What’s coming</a>
-      <a href="/poppet/#why">Why it exists</a>
-      <a href="/poppet/join.html">Join</a>
-    </nav>
-  </header>
-  <div class="mvp-header-line" aria-hidden="true"></div>
-
   <main class="mvp-main">
     <section class="mvp-join-layout">
       <div class="mvp-join-copy">
+        <div class="mvp-join-topbar">
+          <div class="mvp-join-brand">
+            <a class="mvp-wordmark" href="/poppet/">
+              <span>OUT AT</span>
+              <span class="gradient-line"></span>
+            </a>
+            <p>Experiences, together.</p>
+          </div>
+
+          <nav class="mvp-join-utility" aria-label="Out At links">
+            <a href="https://www.instagram.com/outat.co.uk/" target="_blank" rel="noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                <circle cx="12" cy="12" r="4.2"></circle>
+                <circle cx="17.1" cy="6.9" r="1.1" fill="currentColor" stroke="none"></circle>
+              </svg>
+              <span>Instagram</span>
+            </a>
+            <a href="/poppet/">
+              <span>Home</span>
+            </a>
+          </nav>
+        </div>
+
         <h1>Join Out At</h1>
         <p>
           Friendly LGBTQ+ socials, weekends and trips — built around good people, easy connection and plans that don’t feel forced.
         </p>
+
+        <ul class="mvp-feature-list" aria-label="What Out At is about">
+          <li>
+            <span class="mvp-list-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <circle cx="8" cy="9" r="3"></circle>
+                <circle cx="16.5" cy="8.5" r="2.5"></circle>
+                <path d="M4.5 18c.5-2.7 2.4-4.2 5.1-4.2 2.6 0 4.6 1.4 5.2 4.2"></path>
+                <path d="M13.2 18c.4-1.9 1.8-3.1 3.8-3.1 1.8 0 3.1.9 3.7 3.1"></path>
+              </svg>
+            </span>
+            <strong>Socials &amp; events</strong>
+          </li>
+          <li>
+            <span class="mvp-list-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M7 5c1.8 0 3.2 1.3 3.2 3v2.8H8.8c-1.8 0-3.2 1.3-3.2 3.1 0 1.8 1.3 3.1 3.1 3.1h1.6V19"></path>
+                <path d="M17 5c-1.8 0-3.2 1.3-3.2 3v2.8h1.4c1.8 0 3.2 1.3 3.2 3.1 0 1.8-1.3 3.1-3.1 3.1h-1.6V19"></path>
+                <path d="M12 8.8V19"></path>
+              </svg>
+            </span>
+            <strong>Weekends away</strong>
+          </li>
+          <li>
+            <span class="mvp-list-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24">
+                <path d="M3.5 15.5h17"></path>
+                <path d="M5 15.5V9.3h14v6.2"></path>
+                <path d="M7.2 9.3V6.8"></path>
+                <path d="M16.8 9.3V6.8"></path>
+                <path d="M9 18.3h6"></path>
+              </svg>
+            </span>
+            <strong>Group trips</strong>
+          </li>
+        </ul>
+
+        <p class="mvp-location-note">
+          Starting in the UK, with bigger adventures to come.
+        </p>
+
+        <div class="mvp-founder-note">
+          <div class="mvp-founder-avatar" aria-hidden="true"></div>
+          <div class="mvp-founder-copy">
+            <p class="mvp-founder-kicker">Thanks for stopping by.</p>
+            <p>
+              Out At is built for people who want good company, easy connection and shared plans that feel natural.
+            </p>
+            <p>
+              If that sounds like your sort of thing, you’re in the right place.
+            </p>
+            <p class="mvp-founder-signoff">Tom B</p>
+            <a class="mvp-founder-link" href="https://www.instagram.com/outat.co.uk/" target="_blank" rel="noreferrer">Connect on Instagram</a>
+          </div>
+        </div>
+
         <p class="mvp-reassurance">
           We manually review join requests to help keep the community friendly, genuine and spam-free.
         </p>
-
-        <div class="mvp-next-card">
-          <h2>What happens after you request to join?</h2>
-          <ol>
-            <li>We’ll check your details with care.</li>
-            <li>You’ll get a short email with the next step.</li>
-            <li>If it feels right, you can join in. No pressure.</li>
-          </ol>
-        </div>
       </div>
 
-      <section class="join-card mvp-form-card" aria-label="Out At join form">
-        <form class="join-form branded-join-form" action="/api/join" method="post" data-join-form>
-          <h2>Request to join</h2>
+      <div class="mvp-join-form-wrap">
+        <section class="join-card mvp-form-card" aria-label="Out At join form">
+          <form class="join-form branded-join-form" action="/api/join" method="post" data-join-form>
+            <h2>Tell us a bit about yourself</h2>
 
-          <h3 class="mvp-form-section">About you</h3>
-          <div class="form-grid">
-            <label>
-              <span>First name *</span>
-              <input name="first_name" type="text" autocomplete="given-name" required>
+            <h3 class="mvp-form-section">About you</h3>
+            <div class="form-grid">
+              <label>
+                <span>First name *</span>
+                <input name="first_name" type="text" autocomplete="given-name" placeholder="e.g. Jack" required>
+              </label>
+
+              <label>
+                <span>Preferred name <em>optional</em></span>
+                <input name="preferred_name" type="text" autocomplete="nickname" placeholder="e.g. Jack">
+              </label>
+
+              <label class="full-span">
+                <span>Email address *</span>
+                <input name="email" type="email" autocomplete="email" placeholder="e.g. jack@example.com" required>
+              </label>
+
+              <label class="full-span">
+                <span>Instagram username <em>recommended</em></span>
+                <input name="instagram" type="text" autocomplete="off" placeholder="@yourhandle">
+                <small>This helps us keep the community genuine. Private accounts are fine.</small>
+              </label>
+            </div>
+
+            <fieldset class="mvp-interest-grid">
+              <legend>What sounds interesting?</legend>
+              <label><input type="checkbox" name="interests" value="London socials"> <span>London socials</span></label>
+              <label><input type="checkbox" name="interests" value="UK weekends"> <span>UK weekends</span></label>
+              <label><input type="checkbox" name="interests" value="European trips"> <span>European trips</span></label>
+              <label><input type="checkbox" name="interests" value="Cruises"> <span>Cruises</span></label>
+              <label><input type="checkbox" name="interests" value="Open to anything"> <span>Open to anything</span></label>
+            </fieldset>
+
+            <fieldset class="mvp-single-fieldset">
+              <legend>Community</legend>
+              <label><input type="checkbox" name="whatsapp_community" value="yes"> I’d like to join the Out At WhatsApp community</label>
+            </fieldset>
+
+            <label class="full-field">
+              <span>What interests you most about Out At?</span>
+              <textarea name="notes" rows="5" placeholder="Tell us what caught your eye about Out At..."></textarea>
             </label>
 
-            <label>
-              <span>Preferred name <em>optional</em></span>
-              <input name="preferred_name" type="text" autocomplete="nickname">
+            <h3 class="mvp-form-section">Keep me in the loop</h3>
+            <label class="consent-check">
+              <input name="updates_opt_in" type="checkbox" value="yes">
+              <span>I’d like to hear about upcoming socials, trips and community updates from Out At.</span>
             </label>
 
-            <label>
-              <span>Email address *</span>
-              <input name="email" type="email" autocomplete="email" required>
+            <h3 class="mvp-form-section">Privacy</h3>
+            <label class="consent-check">
+              <input name="privacy_agreement" type="checkbox" value="yes" required>
+              <span>I agree to the <a href="/poppet/privacy.html">Out At Privacy Policy</a> and understand my information will be used to manage my join request and communications.</span>
             </label>
 
-            <label>
-              <span>Instagram username <em>recommended</em></span>
-              <input name="instagram" type="text" autocomplete="off" placeholder="@yourhandle">
-              <small>This helps us keep the community genuine. Private accounts are fine.</small>
-            </label>
-          </div>
-
-          <fieldset>
-            <legend>What sounds interesting?</legend>
-            <label><input type="checkbox" name="interests" value="London socials"> London socials</label>
-            <label><input type="checkbox" name="interests" value="UK weekends"> UK weekends</label>
-            <label><input type="checkbox" name="interests" value="European trips"> European trips</label>
-            <label><input type="checkbox" name="interests" value="Cruises"> Cruises</label>
-            <label><input type="checkbox" name="interests" value="Open to anything"> Open to anything</label>
-          </fieldset>
-
-          <fieldset class="mvp-single-fieldset">
-            <legend>Community</legend>
-            <label><input type="checkbox" name="whatsapp_community" value="yes"> I’d like to join the Out At WhatsApp community</label>
-          </fieldset>
-
-          <label class="full-field">
-            <span>What interests you most about Out At?</span>
-            <textarea name="notes" rows="5" placeholder="Tell us what caught your eye about Out At..."></textarea>
-          </label>
-
-          <h3 class="mvp-form-section">Keep me in the loop</h3>
-          <label class="consent-check">
-            <input name="updates_opt_in" type="checkbox" value="yes">
-            <span>I’d like to hear about upcoming socials, trips and community updates from Out At.</span>
-          </label>
-
-          <h3 class="mvp-form-section">Privacy</h3>
-          <label class="consent-check">
-            <input name="privacy_agreement" type="checkbox" value="yes" required>
-            <span>I agree to the <a href="/poppet/privacy.html">Out At Privacy Policy</a> and understand my information will be used to manage my join request and communications.</span>
-          </label>
-
-          <button class="button primary" type="submit">Request to join</button>
-          <p class="form-status" data-form-status role="status" aria-live="polite"></p>
-        </form>
-      </section>
+            <div class="mvp-form-footer">
+              <button class="button primary" type="submit">Request to join</button>
+              <p class="mvp-privacy-note">Your info is safe with us. We respect your privacy.</p>
+              <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </section>
+      </div>
     </section>
 
-    <section class="mvp-host">
-      <div>
-        <p class="eyebrow">Meet your host</p>
-        <h2>Hi, I’m Tom.</h2>
-      </div>
-      <div>
-        <p>
-          I’ve spent years organising trips for friends, planning adventures and helping people feel included.
-        </p>
-        <p>
-          Out At is starting small — London socials first, then a first weekend away — and growing from there.
-        </p>
-        <div class="mvp-chip-row">
-          <span>Based between London and Brighton</span>
-          <span>Social travel, not forced fun</span>
-          <span>Starting small</span>
-        </div>
+    <section class="mvp-wave-section" aria-label="What Out At stands for">
+      <div class="mvp-wave"></div>
+      <div class="mvp-values">
+        <article>
+          <h3>Welcoming</h3>
+          <p>Inclusive, friendly and open to all.</p>
+        </article>
+        <article>
+          <h3>Real connections</h3>
+          <p>Good people, good vibes, no forced energy.</p>
+        </article>
+        <article>
+          <h3>Curated experiences</h3>
+          <p>Socials, weekends and adventures with intention.</p>
+        </article>
+        <article>
+          <h3>Built for community</h3>
+          <p>Starting small, growing together.</p>
+        </article>
       </div>
     </section>
   </main>
