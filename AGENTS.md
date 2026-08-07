@@ -37,4 +37,3 @@ This public repository contains the Out At website and its Cloudflare Pages Func
 4. Run `npm test` and perform the manual checks in `docs/testing.md`.
 5. Report changed routes, test evidence, risks, and rollback in the pull request.
 6. Keep deployment as a separate reviewed action.
-

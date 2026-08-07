@@ -38,4 +38,3 @@ Browser
 ## Related source of truth
 
 Approved product intent, brand guidance, journeys, and system context live in the private `out-at-os` repository. Public code should implement that context without copying private operating material into this repository.
-

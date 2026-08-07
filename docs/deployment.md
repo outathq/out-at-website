@@ -42,4 +42,3 @@ Use Cloudflare's deployment history to redeploy the last known-good production v
 - Preview and production environment separation.
 - Presence and ownership of `JOIN_FORM_ENDPOINT` in each environment.
 - Access, alerting, and rollback responsibilities.
-

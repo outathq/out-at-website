@@ -19,4 +19,3 @@
 - Data or consent impact: None / describe
 - Environment change: None / describe
 - Deployment or rollback notes:
-

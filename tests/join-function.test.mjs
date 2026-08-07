@@ -65,4 +65,3 @@ test("rejects unsupported methods", async () => {
   const response = await onRequest();
   assert.equal(response.status, 405);
 });
-

@@ -28,4 +28,3 @@ body:
     id: risks
     attributes:
       label: Privacy, accessibility, and deployment considerations
-

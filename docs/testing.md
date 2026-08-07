@@ -26,4 +26,3 @@ For every user-facing change:
 ## Production smoke check
 
 After an approved deployment, verify the deployed commit, key routes, redirects, and form method handling. Do not submit personal data merely to test availability.
-
