@@ -1,9 +1,9 @@
 export async function onRequestPost({ request, env }) {
-  const endpoint = env.JOIN_FORM_ENDPOINT;
+  const endpoint = env.JOIN_FORM_ENDPOINT || env["JOIN-FORM-ENDPOINT"];
 
   if (!endpoint) {
     return Response.json(
-      { ok: false, error: "JOIN_FORM_ENDPOINT is not configured." },
+      { ok: false, error: "JOIN_FORM_ENDPOINT or JOIN-FORM-ENDPOINT is not configured." },
       { status: 500 }
     );
   }
