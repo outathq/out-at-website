@@ -11,47 +11,23 @@
   <link rel="stylesheet" href="../assets/mvp.css">
   <script src="../assets/join-form.js" defer></script>
 </head>
-<body class="mvp-page">
-  <main class="mvp-main">
+<body class="private-page private-form-page">
+  <header class="private-header private-shell">
+    <a class="private-brand" href="/poppet/" aria-label="Out At home"><span>OUT AT</span><span class="gradient-line"></span></a>
+    <a class="text-link" href="/poppet/">Back to Tom’s note</a>
+  </header>
+  <main class="private-shell">
     <section class="mvp-join-layout">
       <div class="mvp-join-copy">
-        <div class="mvp-join-topbar">
-          <div class="mvp-join-brand">
-            <a class="mvp-wordmark" href="/poppet/">
-              <span>OUT AT</span>
-              <span class="gradient-line"></span>
-            </a>
-            <p>Good company, built in.</p>
-          </div>
-          <nav class="mvp-join-utility" aria-label="Out At links">
-            <a href="/poppet/"><span>Back to the introduction</span></a>
-          </nav>
-        </div>
-
-        <p class="eyebrow">A private early conversation</p>
-        <h1>Could this be your sort of trip?</h1>
+        <p class="eyebrow">Your honest view</p>
+        <h1>Tell me what you think.</h1>
         <p>
           Out At is exploring relaxed, hosted LGBTQ+ weekends and trips with clear plans, a friendly group and enough space to make the experience your own.
         </p>
 
-        <ul class="mvp-feature-list" aria-label="What Out At is exploring">
-          <li><strong>Small, thoughtfully brought-together groups</strong></li>
-          <li><strong>A visible host and a few useful anchor plans</strong></li>
-          <li><strong>Freedom to join in or do your own thing</strong></li>
-        </ul>
-
-        <div class="mvp-founder-note">
-          <div class="mvp-founder-avatar" aria-hidden="true"></div>
-          <div class="mvp-founder-copy">
-            <p class="mvp-founder-kicker">Thanks for taking a look.</p>
-            <p>Your answers will help me understand whether the idea, timing and group format feel right. There’s no commitment to book anything.</p>
-            <p class="mvp-founder-signoff">Tom B</p>
-          </div>
-        </div>
-
-        <p class="mvp-reassurance">
-          I’ll review each response personally. Your answers won’t be shared with other prospective travellers.
-        </p>
+        <p>This isn’t an application and you don’t need to sell yourself. I’m trying to understand whether the idea works in real life—particularly whether Sitges is feasible this September.</p>
+        <p>I’ll read every response myself. Your answers won’t be shared with other prospective travellers.</p>
+        <p class="private-signoff">Tom</p>
       </div>
 
       <div class="mvp-join-form-wrap">
@@ -90,16 +66,6 @@
               <label><input type="radio" name="usual_travel_party" value="With a partner"> <span>With a partner</span></label>
               <label><input type="radio" name="usual_travel_party" value="With friends"> <span>With friends</span></label>
               <label><input type="radio" name="usual_travel_party" value="It varies"> <span>It varies</span></label>
-            </fieldset>
-
-            <fieldset class="mvp-interest-grid">
-              <legend>What appeals to you? <em>Choose any</em></legend>
-              <label><input type="checkbox" name="interests" value="A ready-made group"> <span>A ready-made group</span></label>
-              <label><input type="checkbox" name="interests" value="A visible host"> <span>A visible host</span></label>
-              <label><input type="checkbox" name="interests" value="A few clear plans"> <span>A few clear plans</span></label>
-              <label><input type="checkbox" name="interests" value="Freedom to opt in and out"> <span>Freedom to opt in and out</span></label>
-              <label><input type="checkbox" name="interests" value="LGBTQ+ welcome and reassurance"> <span>LGBTQ+ welcome and reassurance</span></label>
-              <label><input type="checkbox" name="interests" value="Meeting people I might travel with again"> <span>Meeting people I might travel with again</span></label>
             </fieldset>
 
             <h3 class="mvp-form-section">The Sitges possibility</h3>
@@ -143,7 +109,7 @@
             </label>
 
             <div class="mvp-form-footer">
-              <button class="button primary" type="submit">Share my interest</button>
+              <button class="button primary" type="submit">Send my thoughts</button>
               <p class="mvp-privacy-note">No booking commitment. No hard sell.</p>
               <p class="form-status" data-form-status role="status" aria-live="polite"></p>
             </div>
@@ -152,5 +118,6 @@
       </div>
     </section>
   </main>
+  <footer class="private-footer private-shell"><span>Out At</span><a href="mailto:hello@outat.co.uk">hello@outat.co.uk</a></footer>
 </body>
 </html>

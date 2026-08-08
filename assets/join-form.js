@@ -31,7 +31,7 @@
       }
 
       form.reset();
-      setStatus("Thanks—this is genuinely useful.\n\nTom will review your answers personally and be in touch if a short conversation would help.\n\nThere’s no booking commitment and no hard sell.", "success");
+      setStatus("Thanks for sharing this.\n\nI’ll read your answers and be in touch if a quick conversation would be useful.\n\nTom", "success");
     } catch (error) {
       setStatus("Something didn’t send. Please try again, or email hello@outat.co.uk.", "error");
     } finally {
