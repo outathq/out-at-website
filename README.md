@@ -13,8 +13,10 @@ The public site is temporarily locked down. Guessed join, trip and privacy URLs 
 
 The fuller site and join form files remain available under `/poppet/...` for direct testing.
 
-- `/poppet/` Two-page MVP homepage
-- `/poppet/join.html` Two-page MVP join form
+- `/poppet/` Private, travel-first validation introduction
+- `/poppet/join.html` Travel-interest and Sitges qualification form
+
+These routes are unlisted and marked `noindex`, but a direct production URL is not an access-control boundary. Use Cloudflare Access if the routes must be restricted to approved identities before sharing them.
 
 ## Deploy
 

@@ -50,6 +50,16 @@ test("join form has required consent and submit wiring", async () => {
   assert.match(html, /(?:action=["']\/api\/join["']|join-form\.js)/i);
   assert.match(html, /type=["']checkbox["']/i);
   assert.match(html, /privacy/i);
+  assert.match(html, /name=["']sitges_readiness["']/i);
+  assert.match(html, /name=["']weekend_budget["']/i);
+  assert.match(html, /name=["']confidence_needs["']/i);
+});
+
+test("private validation routes stay out of search indexes", async () => {
+  for (const path of ["poppet/index.html", "poppet/join.html", "poppet/privacy.html", "poppet/trips/sitges-2026.html"]) {
+    const html = await readFile(path, "utf8");
+    assert.match(html, /<meta\s+name=["']robots["']\s+content=["']noindex, nofollow["']>/i);
+  }
 });
 
 test("public launch routes remain redirected to the holding page", async () => {

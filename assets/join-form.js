@@ -31,7 +31,7 @@
       }
 
       form.reset();
-      setStatus("You’re in the right place 🎉\n\nThanks for requesting to join Out At.\n\nWe’ll review your details and send you an email shortly with the next step.\n\nNo spam. No pressure. Just good people and good plans.", "success");
+      setStatus("Thanks for sharing this.\n\nI’ll read your answers and be in touch if a quick conversation would be useful.\n\nTom", "success");
     } catch (error) {
       setStatus("Something didn’t send. Please try again, or email hello@outat.co.uk.", "error");
     } finally {
